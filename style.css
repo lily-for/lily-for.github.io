@@ -40,3 +40,10 @@ a:focus-visible,button:focus-visible{outline-color:#b48527}
 #rover .lead-media img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
 @media(max-width:1000px) and (min-width:801px){#rover .case-layout{grid-template-columns:minmax(0,1fr) minmax(0,200px)}}
 @media(max-width:800px){#rover .case-layout{grid-template-columns:1fr;gap:24px}#rover .lead-media{justify-self:start;max-width:280px}}
+
+/* Education beneath professional experience and technical tools. */
+.experience .education{margin-top:32px;padding-top:24px}
+.education-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 34px;margin-top:16px}
+.education-grid h4{font-size:14px;line-height:1.5;margin:0;font-weight:600}
+.education-grid p:not(.label){font-size:12px;margin-top:6px}
+@media(max-width:800px){.education-grid{grid-template-columns:1fr;gap:20px}.experience .education{margin-top:24px}}
