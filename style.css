@@ -8,7 +8,7 @@ h1,h2,h3{font-family:'Trebuchet MS','Segoe UI',sans-serif}h1{color:#4d3022}.intr
 .intro:before{content:'';position:absolute;top:0;left:0;right:0;height:12px;background:linear-gradient(to bottom,#174d4b 0 25%,#a64e2c 25% 50%,#c89b32 50% 75%,#643c58 75% 100%)}
 .intro-photo{background:#eddfbd;border-color:#bd9b65;box-shadow:3px 3px 0 #cdb488}.intro-photo figcaption{color:#644831}
 .intro-links a{font-weight:600}.index-grid{border:0;gap:12px}.index-grid>a{border:0;border-radius:9px 9px 2px 2px;background:#174d4b;color:#fff2db;padding:20px;box-shadow:0 3px 0 #d6c1a0}
-.index-grid>a:nth-child(2){background:#994624}.index-grid>a:nth-child(3){background:#b48527;color:#2e2618}.index-grid>a:nth-child(4){background:#5b3750}
+.index-grid>a:nth-child(2){background:#994624}.index-grid>a[href="#telescope"]{background:#b48527;color:#2e2618}.index-grid>a[href="#truck"]{background:#5b3750}
 .index-grid>a>span:not(.index-num),.index-grid small,.index-num{color:inherit;opacity:.9}.index-grid>a:hover{filter:brightness(1.07)}
 .case{border-top:1px solid var(--line);--accent:#174d4b}.case-head{border-left:5px solid var(--accent);padding-left:16px}.case-head h2{color:var(--ink)}
 #neurosense{--accent:#174d4b}#drone{--accent:#994624}#telescope{--accent:#9c711b}#truck{--accent:#5b3750}
