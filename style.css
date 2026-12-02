@@ -34,9 +34,9 @@ aside::-webkit-scrollbar-thumb:hover{background:#e0b974}
 aside::-webkit-scrollbar-corner{background:#123e3c}
 a:focus-visible,button:focus-visible{outline-color:#b48527}
 
-/* Rescue Rover project facts and portrait layout. */
-#rover .lead-media{align-self:start}
-#rover .lead-media img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain}
-#rover .rover-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;border-left:0;border-top:2px solid var(--accent);padding:18px 0 0;margin:0}
-#rover .rover-facts dd{margin:0}
-@media(max-width:550px){#rover .rover-facts{grid-template-columns:1fr;gap:14px}}
+/* Rescue Rover portrait layout. */
+#rover .case-layout{grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:clamp(20px,3vw,36px)}
+#rover .lead-media{width:100%;max-width:250px;justify-self:end;align-self:start}
+#rover .lead-media img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:1000px) and (min-width:801px){#rover .case-layout{grid-template-columns:minmax(0,1fr) minmax(0,200px)}}
+@media(max-width:800px){#rover .case-layout{grid-template-columns:1fr;gap:24px}#rover .lead-media{justify-self:start;max-width:280px}}
