@@ -47,3 +47,28 @@ a:focus-visible,button:focus-visible{outline-color:#b48527}
 .education-grid h4{font-size:14px;line-height:1.5;margin:0;font-weight:600}
 .education-grid p:not(.label){font-size:12px;margin-top:6px}
 @media(max-width:800px){.education-grid{grid-template-columns:1fr;gap:20px}.experience .education{margin-top:24px}}
+
+/* Keep reading and navigation comfortable on tablets and phones. */
+@media(max-width:800px){
+  aside{overflow-y:visible}
+  .nav-group{gap:2px}
+  .nav-group>a{font-size:12px;min-height:32px;display:flex;align-items:center;padding:5px 0}
+  .nav-group .nav-label{font-size:10px}
+  .case-layout,.experience-grid,.contact{grid-template-columns:minmax(0,1fr);gap:24px}
+  .skills{padding:24px 0 0;border-left:0;border-top:1px solid var(--line)}
+  .notes p,.notes ul,.job p:last-child,.skills dd,.contact p:not(.label){font-size:14px}
+  .contact p:not(.label){max-width:none}
+  .contact-links a,.intro-links a{min-height:36px;display:flex;align-items:center;overflow-wrap:anywhere}
+  .intro-links{flex-wrap:wrap;gap:8px 25px}
+  .lightbox-bar button{min-height:44px}
+}
+@media(max-width:420px){
+  aside{grid-template-columns:minmax(0,1fr)}
+  .sidebar-note{text-align:left;font-size:11px}
+  .nav-group{flex-basis:125px;min-width:0}
+  .index-grid{grid-template-columns:minmax(0,1fr)}
+  .index-grid strong{font-size:15px}
+  .index-grid>a>span:not(.index-num){font-size:12px}
+  .index-grid small{font-size:11px;max-width:none}
+  .gallery img{height:120px}
+}
