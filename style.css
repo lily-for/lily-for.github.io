@@ -72,3 +72,20 @@ a:focus-visible,button:focus-visible{outline-color:#b48527}
   .index-grid small{font-size:11px;max-width:none}
   .gallery img{height:120px}
 }
+
+/* Infrared range tests */
+#infrared .media-head h3 { color: var(--accent); }
+#infrared .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#infrared .gallery img { height: 185px; }
+#infrared .gallery figcaption { font-size: 12px; }
+.ir-context { margin: -5px 0 14px; color: var(--muted); font-size: 13px; }
+
+@media (min-width: 1001px) {
+  .ir-stages {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+  #infrared .ir-final { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  #infrared .gallery img { height: 205px; }
+}
